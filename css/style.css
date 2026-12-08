@@ -1,0 +1,870 @@
+/* ========================================
+   SAMAVOYAGE1 — DESIGN ELEGANT
+   Bleu marine, blanc casse et or
+======================================== */
+
+:root {
+    --bleu: #20294A;
+    --bleu-fonce: #151D38;
+    --bleu-clair: #F0F2F8;
+    --bleu-bordure: #E2E5ED;
+
+    --blanc: #FFFFFF;
+    --fond: #F7F8FC;
+    --texte: #252B3B;
+    --gris: #737B8D;
+
+    --vert: #168653;
+    --rouge: #B83243;
+    --orange: #94651F;
+
+    --or: #C5A46D;
+    --or-clair: #F7F0E4;
+
+    --ombre: 0 8px 28px rgba(32, 41, 74, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--bleu);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--or);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* ========================================
+   EN-TETE
+======================================== */
+
+.entete {
+    background: linear-gradient(120deg, #151D38, #303B61);
+    color: var(--blanc);
+    border-bottom: 3px solid var(--or);
+    padding: 20px 6%;
+    box-shadow: 0 5px 22px rgba(21, 29, 56, 0.10);
+}
+
+.entete-contenu {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icone {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid #C5A46D80;
+    color: var(--or);
+    font-size: 25px;
+}
+
+.logo h1 {
+    color: var(--blanc);
+    font-size: 25px;
+    line-height: 1.2;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #DDE2F0;
+}
+
+.badge-securite {
+    color: #F0DDBB;
+    background: rgba(197, 164, 109, 0.12);
+    border: 1px solid #C5A46D80;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ========================================
+   CONTENU PRINCIPAL
+======================================== */
+
+.conteneur {
+    width: min(1200px, 92%);
+    margin: 35px auto;
+}
+
+.introduction {
+    margin-bottom: 28px;
+}
+
+.surtitre {
+    color: #9A7A46;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.introduction h2 {
+    color: var(--bleu-fonce);
+    font-size: clamp(26px, 4vw, 36px);
+    margin: 5px 0;
+    line-height: 1.25;
+}
+
+.introduction p {
+    color: var(--gris);
+    max-width: 650px;
+}
+
+/* ========================================
+   CARTES ET COLONNES
+======================================== */
+
+.grille {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.carte {
+    background: var(--blanc);
+    border: 1px solid var(--bleu-bordure);
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: var(--ombre);
+    min-width: 0;
+}
+
+.carte-titre {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.carte-icone {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: var(--bleu-clair);
+    border: 1px solid #E1D5C1;
+    color: var(--bleu);
+    font-size: 22px;
+}
+
+.carte-titre h3 {
+    color: var(--bleu-fonce);
+    font-size: 20px;
+}
+
+.carte-titre p {
+    font-size: 13px;
+    color: var(--gris);
+}
+
+/* ========================================
+   ETAPES
+======================================== */
+
+.etapes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.etape {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+    background: var(--bleu-clair);
+    color: var(--bleu-fonce);
+    border: 1px solid var(--bleu-bordure);
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* ========================================
+   FORMULAIRE
+======================================== */
+
+.groupe {
+    margin-bottom: 17px;
+}
+
+.groupe label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: var(--texte);
+}
+
+.groupe input,
+.groupe select {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 13px;
+    border: 1px solid #D7DCE7;
+    border-radius: 10px;
+    background: var(--blanc);
+    color: var(--texte);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.groupe input:hover,
+.groupe select:hover {
+    border-color: #AAB3C9;
+}
+
+.groupe input:focus,
+.groupe select:focus {
+    border-color: var(--or);
+    box-shadow: 0 0 0 3px rgba(197, 164, 109, 0.18);
+}
+
+.groupe input::placeholder {
+    color: #9AA3B4;
+}
+
+.ligne-formulaire {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* ========================================
+   TRAJET
+======================================== */
+
+.trajet {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 12px;
+    align-items: center;
+    background: var(--bleu-clair);
+    border: 1px solid var(--bleu-bordure);
+    padding: 17px;
+    border-radius: 13px;
+    margin-bottom: 22px;
+}
+
+.ville-petit {
+    font-size: 11px;
+    color: var(--gris);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.ville-nom {
+    color: var(--bleu-fonce);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.fleche-trajet {
+    color: var(--or);
+    font-size: 23px;
+}
+
+/* ========================================
+   MODES DE PAIEMENT
+======================================== */
+
+.modes-paiement {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.mode-paiement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 125px;
+    padding: 12px;
+    text-align: center;
+}
+.mode-paiement:hover {
+    border-color: var(--or);
+}
+
+.mode-paiement input {
+    align-self: flex-start;
+    accent-color: var(--bleu);
+}
+
+.mode-paiement:has(input:checked) {
+    background: var(--or-clair);
+    border: 2px solid var(--or);
+}
+
+.mode-paiement span {
+    color: var(--bleu-fonce);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Uniformiser les images des moyens de paiement */
+
+.mode-paiement .image-paiement {
+    display: block;
+    width: 100px;
+    height: 45px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
+/* ========================================
+   TOTAL ET BOUTONS
+======================================== */
+
+.resume-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+    padding: 17px;
+    border: 1px solid #E8D9BE;
+    border-left: 4px solid var(--or);
+    border-radius: 12px;
+    background: var(--or-clair);
+}
+
+.resume-total span {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.resume-total strong {
+    color: var(--bleu-fonce);
+    font-size: 23px;
+}
+
+.bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 12px 18px;
+    background: var(--bleu);
+    color: var(--blanc);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.bouton:hover {
+    background: var(--bleu-fonce);
+    color: var(--blanc);
+}
+
+.bouton:active {
+    transform: scale(0.99);
+}
+
+.bouton:focus-visible {
+    outline: 3px solid #C5A46D80;
+    outline-offset: 3px;
+}
+
+.bouton-secondaire {
+    background: var(--blanc);
+    color: var(--bleu);
+    border: 1px solid var(--bleu-bordure);
+}
+
+.bouton-secondaire:hover {
+    background: var(--bleu-clair);
+    color: var(--bleu-fonce);
+}
+
+.boutons-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.boutons-actions .bouton {
+    flex: 1;
+    min-width: 130px;
+}
+
+/* ========================================
+   MESSAGES
+======================================== */
+
+.message {
+    padding: 13px 15px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.message-erreur {
+    color: var(--rouge);
+    background: #FFF0F1;
+    border: 1px solid #FFD4D8;
+}
+
+.message-succes {
+    color: var(--vert);
+    background: #E8F8EF;
+    border: 1px solid #C5ECD4;
+}
+
+.texte-aide {
+    color: var(--gris);
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* ========================================
+   BILLET
+======================================== */
+
+.billet {
+    overflow: hidden;
+    border: 1px solid var(--bleu-bordure);
+    border-radius: 16px;
+    background: var(--blanc);
+    box-shadow: 0 6px 22px rgba(32, 41, 74, 0.05);
+}
+
+.billet-entete {
+    padding: 22px;
+    background: linear-gradient(120deg, #151D38, #303B61);
+    border-bottom: 3px solid var(--or);
+    color: var(--blanc);
+}
+
+.billet-marque {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.billet-marque h3 {
+    color: var(--blanc);
+    font-size: 21px;
+}
+
+.billet-marque p {
+    color: #DDE2F0;
+    font-size: 12px;
+}
+
+.statut {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.statut-valide {
+    color: var(--vert);
+    background: #E8F8EF;
+}
+
+.statut-utilise {
+    color: var(--orange);
+    background: #FFF3DC;
+}
+
+.statut-expire,
+.statut-annule {
+    color: var(--rouge);
+    background: #FFF0F1;
+}
+
+.statut-attente {
+    color: var(--orange);
+    background: #FFF3DC;
+}
+
+.billet-trajet {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 24px 18px;
+    border-bottom: 1px dashed var(--bleu-bordure);
+}
+
+.billet-ville {
+    color: var(--bleu-fonce);
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.billet-corps {
+    padding: 22px;
+}
+
+.details-billet {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 12px;
+}
+
+.detail {
+    min-width: 0;
+}
+
+.detail .libelle {
+    display: block;
+    color: var(--gris);
+    font-size: 11px;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+}
+
+.detail .valeur {
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--texte);
+}
+
+.reference-billet {
+    background: var(--fond);
+    border: 1px dashed var(--or);
+    border-radius: 10px;
+    padding: 13px;
+    margin-bottom: 20px;
+}
+
+.reference-billet span {
+    display: block;
+    color: var(--gris);
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.reference-billet strong {
+    color: var(--bleu-fonce);
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   QR CODE ET EXPIRATION
+======================================== */
+
+.qr-section {
+    text-align: center;
+    padding: 20px 10px;
+    border-top: 1px dashed var(--bleu-bordure);
+    margin-top: 20px;
+}
+
+.qr-section img {
+    display: block;
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    margin: 12px auto;
+}
+
+.qr-section p {
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.expiration {
+    margin-top: 15px;
+    padding: 12px;
+    border: 1px solid #E8D9BE;
+    border-radius: 10px;
+    background: var(--or-clair);
+    color: var(--bleu-fonce);
+    font-size: 13px;
+}
+
+/* ========================================
+   BILLET VIDE
+======================================== */
+
+.billet-vide {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--gris);
+}
+
+.billet-vide .illustration {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.billet-vide h4 {
+    color: var(--bleu-fonce);
+    margin-bottom: 5px;
+}
+
+/* ========================================
+   HISTORIQUE DES BILLETS
+======================================== */
+
+.historique {
+    margin-top: 30px;
+}
+
+.historique-entete {
+    margin-bottom: 20px;
+}
+
+.historique-entete h3 {
+    color: var(--bleu-fonce);
+    font-size: 21px;
+}
+
+.historique-entete p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+.recherche-historique {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.recherche-historique input {
+    min-width: 0;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #D7DCE7;
+    border-radius: 9px;
+}
+
+.table-conteneur {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 13px 12px;
+    border-bottom: 1px solid #E8ECF3;
+    white-space: nowrap;
+}
+
+th {
+    background: var(--bleu-clair);
+    color: var(--bleu-fonce);
+}
+
+tbody tr:hover {
+    background: #F8F9FC;
+}
+
+.table-vide {
+    text-align: center;
+    color: var(--gris);
+    padding: 25px;
+}
+
+/* ========================================
+   PIED DE PAGE
+======================================== */
+
+.pied-page {
+    margin-top: 45px;
+    padding: 25px 6%;
+    text-align: center;
+    color: var(--gris);
+    background: var(--blanc);
+    border-top: 1px solid var(--bleu-bordure);
+    font-size: 13px;
+}
+
+.pied-page strong {
+    color: var(--bleu-fonce);
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 850px) {
+    .grille {
+        grid-template-columns: 1fr;
+    }
+
+    .conteneur {
+        margin: 25px auto;
+    }
+}
+
+@media (max-width: 520px) {
+    .entete {
+        padding: 14px 4%;
+    }
+
+    .entete-contenu {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .logo h1 {
+        font-size: 21px;
+    }
+
+    .badge-securite {
+        font-size: 10px;
+        padding: 6px 8px;
+    }
+
+    .conteneur {
+        width: 94%;
+    }
+
+    .carte {
+        padding: 17px;
+        border-radius: 14px;
+    }
+
+    .ligne-formulaire {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .details-billet {
+        gap: 14px 8px;
+    }
+
+    .billet-ville {
+        font-size: 16px;
+    }
+
+    .recherche-historique {
+        grid-template-columns: 1fr;
+    }
+
+    .modes-paiement {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ========================================
+   IMPRESSION ET PDF
+======================================== */
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .entete,
+    .introduction,
+    .formulaire-reservation,
+    .historique,
+    .pied-page,
+    .no-print {
+        display: none !important;
+    }
+
+    .conteneur {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+    }
+
+    .grille {
+        display: block;
+    }
+
+    .carte-billet {
+        display: block !important;
+        border: none;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .carte-billet > .carte-titre {
+        display: none;
+    }
+
+    .billet {
+        max-width: 650px;
+        margin: 0 auto;
+        border: 1px solid #B7CDE3;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .billet-entete,
+    .trajet,
+    .billet-trajet,
+    .qr-section,
+    .expiration {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .boutons-actions {
+        display: none !important;
+    }
+}
