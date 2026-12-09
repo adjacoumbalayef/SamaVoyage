@@ -1,6 +1,10 @@
-# SamaVoyage1
+# SamaVoyage
 
 Projekt zur Buchung von Seereisen auf der Strecke Dakar - Ziguinchor.
+
+# Blick
+<img width="442" height="577" alt="sv" src="https://github.com/user-attachments/assets/274b6a3e-aee0-41e6-970a-7b883266597f" />
+
 
 ## Was macht das Projekt
 - Buchung von Seereisen Dakar - Ziguinchor
